@@ -1,11 +1,9 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
-
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam                   | Rol                                                              | Eerste verschijning                   |
+| ---------------------- | ---------------------------------------------------------------- | ------------------------------------- |
+| Son Goku               | Hoofdpersonage en Saiyan-krijger die de Aarde beschermt          | Saiyan-saga (eerder in _Dragon Ball_) |
+| Son Gohan              | Zoon van Goku met enorm verborgen potentieel                     | Saiyan-saga                           |
+| Piccolo                | Namekiaanse krijger en mentor van Gohan                          | Saiyan-saga (eerder in _Dragon Ball_) |
+| Vegeta                 | Trotse prins van de Saiyans, eerst vijand en later bondgenoot    | Saiyan-saga                           |
+| Frieza                 | Galactische tiran en aartsvijand tijdens de strijd op Namek      | Namek-saga                            |
